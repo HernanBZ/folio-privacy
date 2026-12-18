@@ -22,14 +22,14 @@
 </head>
 <body>
 <h1>Política de Privacidad de Folio</h1>
-<p><strong>Última actualización:</strong> 14 de diciembre de 2026</p>
+<p><strong>Última actualización:</strong> 18 de diciembre de 2026</p>
 <p><strong>Responsable:</strong> Hernan Baez</p>
 <p><strong>Contacto:</strong> hernanbaez91@gmail.com</p>
-<p>Folio es una app para Android que sirve para guardar enlaces, notas rápidas e imágenes y verlos después. Esta política explica qué datos usa la app y qué pasa con ellos.</p>
+<p>Folio es una app para Android, con una extensión de Chrome, que sirve para guardar enlaces, notas rápidas e imágenes y verlos después. Esta política explica qué datos usan la app y la extensión, y qué pasa con ellos. Hay una sección propia para la <a href="#extension">extensión de Chrome</a> y un resumen en inglés al final (<a href="#english">English summary</a>).</p>
 <h2>Resumen</h2>
 <ul>
 <li>Folio <strong>no necesita cuenta ni registro</strong>. El acceso con Google es opcional.</li>
-<li>Tu biblioteca queda <strong>en tu teléfono</strong>. Para organizar los enlaces nuevos, su título, descripción y sitio, junto con el idioma de la app, pasan por un servicio de IA (podés apagarlo en Ajustes).</li>
+<li>Tu biblioteca queda <strong>en tu teléfono</strong> (o, en la extensión de Chrome, en tu navegador). Para organizar los enlaces nuevos, su título, descripción y sitio, junto con el idioma de la app, pasan por un servicio de IA (podés apagarlo en Ajustes).</li>
 <li>Folio <strong>no incluye publicidad, analítica ni herramientas de seguimiento</strong>.</li>
 <li>Para mostrar el título y la vista previa de un enlace, la app consulta la web de ese enlace y algunos servicios públicos (detallados más abajo).</li>
 </ul>
@@ -66,7 +66,17 @@
 <li>No vendemos ni compartimos tus datos.</li>
 <li>No creamos perfiles ni mostramos publicidad.</li>
 <li>No usamos tu ubicación, contactos, micrófono ni cámara.</li>
-<li>Las sugerencias de sección y de título se calculan en tu teléfono, sin enviar tu contenido a ningún servicio.</li>
+<li>Si apagás la organización con IA o no hay conexión, las sugerencias de sección y de título se calculan en tu teléfono, sin enviar tu contenido a ningún servicio.</li>
+</ul>
+<h2 id="extension">Extensión de Chrome</h2>
+<p>La extensión de Folio para Chrome guarda las páginas, enlaces e imágenes que vos elegís guardar y los sincroniza, si querés, con la app del celular.</p>
+<ul>
+<li><strong>Qué lee.</strong> Solo cuando tocás el ícono de Folio o usás el clic derecho (“Guardar en Folio”), la extensión lee de la pestaña activa su dirección, título, descripción e imagen de vista previa. También guarda el enlace o la imagen sobre el que hiciste clic derecho. No lee tu historial de navegación ni el contenido de otras pestañas, y no se ejecuta en segundo plano sobre las páginas que visitás.</li>
+<li><strong>Dónde se guarda.</strong> Tu biblioteca queda en el almacenamiento local de la extensión, dentro de tu navegador. Si desinstalás la extensión, se borra.</li>
+<li><strong>Google (opcional).</strong> Si elegís “Continuar con Google”, la extensión usa tu correo para mostrar la cuenta conectada y el permiso <code>drive.appdata</code> para sincronizar el archivo de respaldo <code>folio-backup.json</code> con la app del celular, en la carpeta oculta de aplicaciones de tu Google Drive, como se describe más abajo. El token de acceso se guarda solo durante la sesión del navegador. Podés desconectar la cuenta desde Ajustes de la extensión.</li>
+<li><strong>IA y colecciones compartidas.</strong> Funcionan igual que en la app: con la IA se envían únicamente el título, la descripción y el dominio de la página que guardás y los nombres de tus colecciones no privadas; en las colecciones compartidas se guardan en el servidor de Folio los elementos de esa colección. Las colecciones privadas no se muestran ni se ofrecen en la extensión.</li>
+<li><strong>Permisos del navegador.</strong> <code>activeTab</code> y <code>scripting</code>: leer los datos de la página que guardás. <code>contextMenus</code>: el menú de clic derecho. <code>storage</code>: guardar tu biblioteca y tus preferencias en el navegador. <code>identity</code>: iniciar sesión con Google. Acceso a <code>googleapis.com</code> (Google Drive) y a los servicios de Folio en Cloudflare, solo para las funciones descritas.</li>
+<li><strong>Datos de Google.</strong> El uso que hace Folio de la información recibida de las APIs de Google cumple con la <a href="https://developer.chrome.com/docs/webstore/program-policies/limited-use">Política de datos de usuario de Chrome Web Store</a>, incluidos los requisitos de uso limitado. Los datos de Google no se transfieren a terceros ni se usan para publicidad.</li>
 </ul>
 <h2>Compartir desde Folio</h2>
 <p>Cuando tocás el botón de compartir de una tarjeta, Folio abre el menú de compartir de Android con el enlace, el texto o la imagen. Lo que ocurra después depende de la app que elijas.</p>
@@ -80,18 +90,20 @@
 <p>Los widgets de la pantalla de inicio muestran cuántos folios tenés sin revisar y los títulos más recientes, y la imagen de "Mi Resumen de Folio" muestra estadísticas, colecciones y etiquetas; ninguno de los dos incluye tus colecciones privadas. La imagen solo sale del teléfono si vos la compartís.</p>
 
 <h2>Sincronización opcional con Google Drive</h2>
-<p>Folio no tiene cuentas propias. Si elegís "Continuar con Google", la app pide tu correo y perfil básico para mostrar la cuenta conectada, y permiso para usar la carpeta oculta de aplicaciones de tu Google Drive (permiso drive.appdata). La sincronización guarda tus enlaces, notas, imágenes, etiquetas y colecciones (incluidas las privadas) exclusivamente en esa carpeta de tu Drive personal. Folio no puede ver ni modificar el resto de tus archivos. Podés desconectar la cuenta desde Ajustes; para borrar la copia, entrá en drive.google.com → Configuración → Administrar apps → Folio → Borrar datos de la app ocultos.</p>
+<p>Folio no tiene cuentas propias. Si elegís "Continuar con Google" (en la app o en la extensión de Chrome), pide tu correo y perfil básico para mostrar la cuenta conectada, y permiso para usar la carpeta oculta de aplicaciones de tu Google Drive (permiso drive.appdata). La sincronización guarda tus enlaces, notas, imágenes, etiquetas y colecciones (incluidas las privadas) exclusivamente en esa carpeta de tu Drive personal. Folio no puede ver ni modificar el resto de tus archivos. Podés desconectar la cuenta desde Ajustes; para borrar la copia, entrá en drive.google.com → Configuración → Administrar apps → Folio → Borrar datos de la app ocultos.</p>
 <h2>Colecciones privadas</h2>
 <p>Podés proteger una sección con la huella, el rostro o el PIN de tu teléfono. La verificación la hace Android: Folio solo recibe si fue correcta y nunca accede a tus datos biométricos. Es un bloqueo de la pantalla de la app; los datos no se cifran por separado.</p>
 <h2>Copia de seguridad</h2>
 <p>Si exportás tu biblioteca, Folio crea un archivo JSON con tus guardados (no incluye los archivos de imagen) y abre el menú de compartir. Vos elegís dónde guardarlo; desde ese momento queda bajo las reglas de la app o servicio que elijas.</p>
 <h2>Seguridad y control</h2>
-<p>Tus datos están en el almacenamiento privado de la app, protegido por el sistema Android. Podés borrar cualquier elemento desde la app, o todos los datos desde Ajustes de Android → Aplicaciones → Folio → Almacenamiento → Borrar datos. Si desinstalás la app, se eliminan.</p>
+<p>Tus datos están en el almacenamiento privado de la app, protegido por el sistema Android. Podés borrar cualquier elemento desde la app, o todos los datos desde Ajustes de Android → Aplicaciones → Folio → Almacenamiento → Borrar datos. Si desinstalás la app, se eliminan. En la extensión de Chrome, podés borrar un folio desde su lista o desinstalar la extensión para eliminar todos sus datos locales.</p>
 <p>Como no tenemos tus datos, no podemos recuperarlos si los perdés (por ejemplo, al borrar la app). Todavía no se pueden restaurar copias desde la app.</p>
 <h2>Menores de edad</h2>
 <p>Folio no está dirigida específicamente a menores y no recopila datos personales de nadie.</p>
 <h2>Cambios en esta política</h2>
 <p>Si la app cambia la forma de tratar los datos, actualizaremos esta política y la fecha de arriba.</p>
+<h2 id="english">English summary (Chrome extension)</h2>
+<p>Folio is an Android app with a Chrome extension for saving links, quick notes and images. The Chrome extension only reads the active tab’s address, title, description and preview image when you click the Folio icon or use the right-click “Save to Folio” menu. Your library is stored locally in your browser. If you choose “Continue with Google”, the extension uses your email address (to show the connected account) and the <code>drive.appdata</code> permission to sync a backup file (<code>folio-backup.json</code>) with the Folio mobile app, inside the hidden app-data folder of your own Google Drive. It cannot see your other Drive files. When AI organization is on, only the page title, description and domain, plus the names of your non-private collections, are sent to a Folio service on Cloudflare that queries Google Gemini (paid tier: Google does not use this data to train its models). Shared collections, which are optional, store their items on a Folio server on Cloudflare. Folio has no ads or analytics, does not sell or share your data, and its use of information received from Google APIs adheres to the <a href="https://developer.chrome.com/docs/webstore/program-policies/limited-use">Chrome Web Store User Data Policy</a>, including the Limited Use requirements. Uninstalling the extension removes its local data; you can delete the Drive copy from drive.google.com → Settings → Manage apps → Folio → Delete hidden app data. Contact: <a href="mailto:hernanbaez91@gmail.com">hernanbaez91@gmail.com</a></p>
 <h2>Contacto</h2>
 <p>Para consultas sobre privacidad escribí a <strong>Hernan Baez</strong>: <a href="mailto:hernanbaez91@gmail.com">hernanbaez91@gmail.com</a></p>
 </body>
